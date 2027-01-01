@@ -1,0 +1,35 @@
+{
+  "model": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+  "device": "cpu",
+  "threads": 4,
+  "image_splitting": false,
+  "max_new_tokens": 4,
+  "python": "3.12.16",
+  "torch": "2.16.0+cpu",
+  "transformers": "4.57.6",
+  "images": 9,
+  "questions": 27,
+  "correct": 23,
+  "accuracy": 0.8518518518518519,
+  "per_task": {
+    "color": {
+      "correct": 9,
+      "total": 9
+    },
+    "shape": {
+      "correct": 5,
+      "total": 9
+    },
+    "count": {
+      "correct": 9,
+      "total": 9
+    }
+  },
+  "load_seconds": 2.9173995000019204,
+  "inference_seconds": 151.64850250002928,
+  "mean_seconds_per_question": 5.616611203704788,
+  "hypothetical_manual_seconds_per_image": 30,
+  "hypothetical_manual_total_seconds": 270,
+  "note": "Synthetic shapes only. Manual time is an assumption, not a measured human baseline. Inference timing includes input preparation and generation, excludes model load and image creation."
+}

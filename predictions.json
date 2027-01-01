@@ -1,0 +1,272 @@
+[
+  {
+    "image": "images/red_circle_1.png",
+    "task": "color",
+    "question": "What color are the shapes? Answer with one word.",
+    "expected": "red",
+    "response": "Red.",
+    "parsed": "red",
+    "correct": true,
+    "seconds": 3.5744223999936366
+  },
+  {
+    "image": "images/red_circle_1.png",
+    "task": "shape",
+    "question": "What shape is shown? Answer with one word.",
+    "expected": "circle",
+    "response": "Circle.",
+    "parsed": "circle",
+    "correct": true,
+    "seconds": 3.259939799987478
+  },
+  {
+    "image": "images/red_circle_1.png",
+    "task": "count",
+    "question": "How many shapes are shown? Answer with one digit.",
+    "expected": "1",
+    "response": "1",
+    "parsed": "1",
+    "correct": true,
+    "seconds": 3.079563000006601
+  },
+  {
+    "image": "images/red_square_2.png",
+    "task": "color",
+    "question": "What color are the shapes? Answer with one word.",
+    "expected": "red",
+    "response": "Red",
+    "parsed": "red",
+    "correct": true,
+    "seconds": 3.1655111000000034
+  },
+  {
+    "image": "images/red_square_2.png",
+    "task": "shape",
+    "question": "What shape is shown? Answer with one word.",
+    "expected": "square",
+    "response": "Rectangle.",
+    "parsed": "",
+    "correct": false,
+    "seconds": 3.1722542000061367
+  },
+  {
+    "image": "images/red_square_2.png",
+    "task": "count",
+    "question": "How many shapes are shown? Answer with one digit.",
+    "expected": "2",
+    "response": "2\nThe",
+    "parsed": "2",
+    "correct": true,
+    "seconds": 3.0883536000037566
+  },
+  {
+    "image": "images/red_triangle_3.png",
+    "task": "color",
+    "question": "What color are the shapes? Answer with one word.",
+    "expected": "red",
+    "response": "Red.",
+    "parsed": "red",
+    "correct": true,
+    "seconds": 2.9998611000046367
+  },
+  {
+    "image": "images/red_triangle_3.png",
+    "task": "shape",
+    "question": "What shape is shown? Answer with one word.",
+    "expected": "triangle",
+    "response": "Triangle.",
+    "parsed": "triangle",
+    "correct": true,
+    "seconds": 3.8703441000106977
+  },
+  {
+    "image": "images/red_triangle_3.png",
+    "task": "count",
+    "question": "How many shapes are shown? Answer with one digit.",
+    "expected": "3",
+    "response": "3",
+    "parsed": "3",
+    "correct": true,
+    "seconds": 6.995774800001527
+  },
+  {
+    "image": "images/green_circle_2.png",
+    "task": "color",
+    "question": "What color are the shapes? Answer with one word.",
+    "expected": "green",
+    "response": "Green",
+    "parsed": "green",
+    "correct": true,
+    "seconds": 6.891796700001578
+  },
+  {
+    "image": "images/green_circle_2.png",
+    "task": "shape",
+    "question": "What shape is shown? Answer with one word.",
+    "expected": "circle",
+    "response": "Circle.",
+    "parsed": "circle",
+    "correct": true,
+    "seconds": 5.275886700008414
+  },
+  {
+    "image": "images/green_circle_2.png",
+    "task": "count",
+    "question": "How many shapes are shown? Answer with one digit.",
+    "expected": "2",
+    "response": "2",
+    "parsed": "2",
+    "correct": true,
+    "seconds": 5.64451270000427
+  },
+  {
+    "image": "images/green_square_3.png",
+    "task": "color",
+    "question": "What color are the shapes? Answer with one word.",
+    "expected": "green",
+    "response": "Green.",
+    "parsed": "green",
+    "correct": true,
+    "seconds": 7.590620699993451
+  },
+  {
+    "image": "images/green_square_3.png",
+    "task": "shape",
+    "question": "What shape is shown? Answer with one word.",
+    "expected": "square",
+    "response": "Rectangle.",
+    "parsed": "",
+    "correct": false,
+    "seconds": 7.534250800003065
+  },
+  {
+    "image": "images/green_square_3.png",
+    "task": "count",
+    "question": "How many shapes are shown? Answer with one digit.",
+    "expected": "3",
+    "response": "3",
+    "parsed": "3",
+    "correct": true,
+    "seconds": 4.752823699993314
+  },
+  {
+    "image": "images/green_triangle_1.png",
+    "task": "color",
+    "question": "What color are the shapes? Answer with one word.",
+    "expected": "green",
+    "response": "Green.",
+    "parsed": "green",
+    "correct": true,
+    "seconds": 3.2811243000032846
+  },
+  {
+    "image": "images/green_triangle_1.png",
+    "task": "shape",
+    "question": "What shape is shown? Answer with one word.",
+    "expected": "triangle",
+    "response": "triangle.",
+    "parsed": "triangle",
+    "correct": true,
+    "seconds": 7.2783620999980485
+  },
+  {
+    "image": "images/green_triangle_1.png",
+    "task": "count",
+    "question": "How many shapes are shown? Answer with one digit.",
+    "expected": "1",
+    "response": "1",
+    "parsed": "1",
+    "correct": true,
+    "seconds": 7.119008299996494
+  },
+  {
+    "image": "images/blue_circle_3.png",
+    "task": "color",
+    "question": "What color are the shapes? Answer with one word.",
+    "expected": "blue",
+    "response": "Blue",
+    "parsed": "blue",
+    "correct": true,
+    "seconds": 7.057486200006679
+  },
+  {
+    "image": "images/blue_circle_3.png",
+    "task": "shape",
+    "question": "What shape is shown? Answer with one word.",
+    "expected": "circle",
+    "response": "Circle.",
+    "parsed": "circle",
+    "correct": true,
+    "seconds": 7.038388800006942
+  },
+  {
+    "image": "images/blue_circle_3.png",
+    "task": "count",
+    "question": "How many shapes are shown? Answer with one digit.",
+    "expected": "3",
+    "response": "3",
+    "parsed": "3",
+    "correct": true,
+    "seconds": 5.290521099988837
+  },
+  {
+    "image": "images/blue_square_1.png",
+    "task": "color",
+    "question": "What color are the shapes? Answer with one word.",
+    "expected": "blue",
+    "response": "Blue",
+    "parsed": "blue",
+    "correct": true,
+    "seconds": 7.15385139999853
+  },
+  {
+    "image": "images/blue_square_1.png",
+    "task": "shape",
+    "question": "What shape is shown? Answer with one word.",
+    "expected": "square",
+    "response": "Rectangle.",
+    "parsed": "",
+    "correct": false,
+    "seconds": 7.200077400004375
+  },
+  {
+    "image": "images/blue_square_1.png",
+    "task": "count",
+    "question": "How many shapes are shown? Answer with one digit.",
+    "expected": "1",
+    "response": "1",
+    "parsed": "1",
+    "correct": true,
+    "seconds": 7.266937400010647
+  },
+  {
+    "image": "images/blue_triangle_2.png",
+    "task": "color",
+    "question": "What color are the shapes? Answer with one word.",
+    "expected": "blue",
+    "response": "Blue",
+    "parsed": "blue",
+    "correct": true,
+    "seconds": 7.1449472999956924
+  },
+  {
+    "image": "images/blue_triangle_2.png",
+    "task": "shape",
+    "question": "What shape is shown? Answer with one word.",
+    "expected": "triangle",
+    "response": "Sphere.",
+    "parsed": "",
+    "correct": false,
+    "seconds": 7.548648099997081
+  },
+  {
+    "image": "images/blue_triangle_2.png",
+    "task": "count",
+    "question": "How many shapes are shown? Answer with one digit.",
+    "expected": "2",
+    "response": "2",
+    "parsed": "2",
+    "correct": true,
+    "seconds": 7.3732347000041045
+  }
+]
